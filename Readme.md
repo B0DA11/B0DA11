@@ -11,11 +11,9 @@
 <div align="center">
 
 <table><tr>
-<td><img src="https://github-readme-stats.vercel.app/api?username=B0DA11&show_icons=true&theme=radical&hide_border=true&count_private=true" /></td>
-<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B0DA11&layout=compact&theme=radical&hide_border=true" /></td>
+<td><img src="https://github-stats-alpha.vercel.app/api?username=B0DA11&cc=0d1117&tc=ff6ec7&ic=7b2fff&bc=0d1117" /></td>
+<td><img src="https://streak-stats.demolab.com/?user=B0DA11&theme=radical&hide_border=true" /></td>
 </tr></table>
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=B0DA11&theme=radical&hide_border=true)
 
 </div>
 
